@@ -120,3 +120,5 @@ const sortedByTitle = sortMovies2(movies, "title");
 if (sortedByTitle[0].title !== "C") {
   throw new Error("sort by title failed");
 }
+
+export {}

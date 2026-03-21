@@ -1,7 +1,6 @@
 {
   "scripts": {
-    "lint": "eslint .",
-    "lint:fix": "eslint . --fix"
+    "hw": "tsc --noEmit --strict"
   },
   "devDependencies": {
     "typescript": "^5.7.2"
