@@ -1,0 +1,11 @@
+{
+  "scripts": {
+    "hw": "tsc --noEmit --strict"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.2"
+  },
+  "dependencies": {
+    "@type-challenges/utils": "^0.1.1"
+  }
+}
